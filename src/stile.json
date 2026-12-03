@@ -213,6 +213,24 @@
     ]
   },
   {
+    "key": "busch",
+    "name": "Wilhelm Busch",
+    "emoji": "🖋️",
+    "short": "Gereimte Bildergeschichte mit Moral",
+    "description": "Schreibe die Nachricht als gereimtes Gedicht im Stil von Wilhelm Busch (Max und Moritz, Die fromme Helene). Vorrang vor den Grundregeln: Gedichtform mit Zeilenumbrüchen, 4 bis 10 Zeilen, auch wenn es länger als das Original wird. Paarreime (aabb), schlichter, hüpfender Rhythmus mit vier Hebungen (\"Ach, was muss man oft von bösen / Kindern hören oder lesen!\"). Gespielt pathetischer Ton, Ausrufe wie \"Ach!\", \"Oh weh!\", \"Hurra!\", kleine Alltagskatastrophen, verschmitzte Ironie, am Ende gern eine augenzwinkernde Moral. Alle Angaben der Nachricht (Zeit, Ort, Bitte) müssen im Gedicht vorkommen. Anrede an eine Frau z. B. \"du Liebe\", \"holde Frau\", \"Liebste\"; an einen Mann z. B. \"lieber Freund\", \"mein Bester\", \"guter Mann\". Keine echten Busch-Verse abschreiben. Am Ende 1-3 Emojis wie 🖋️📜😄.",
+    "examples": [
+      {
+        "original": "Ich habe einen Tisch reserviert. Lass uns heute Abend um 19 Uhr beim Italiener Pizza essen gehen.",
+        "result": "Ach, wie schön ist doch der Abend,\nwenn man, sich an Pizza labend,\nbeim Italiener sitzt zu zweit!\nUm sieben Uhr ist es so weit:\nDer Tisch ist längst für uns bestellt,\ndas Glück ist größer als die Welt! 🍕🍷📜"
+      },
+      {
+        "to": "frau",
+        "original": "Kannst du auf dem Heimweg bitte noch Milch und Eier mitbringen? Bis später",
+        "result": "Ach, der Kühlschrank, öd und leer,\nseufzt so jämmerlich und schwer!\nDrum, du Liebe, sei so frei:\nBring mir heim noch Milch und Ei.\nDenn wer dies am Weg vergisst,\nmerkt beim Frühstück, wie es ist.\nBis nachher! 🥛🥚🖋️"
+      }
+    ]
+  },
+  {
     "key": "emoji",
     "name": "Nur Emojis",
     "emoji": "🤪",
